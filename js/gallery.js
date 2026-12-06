@@ -22,6 +22,10 @@ window.onload = function () {
     slideshow4.currentSlideIndex = 1;
     showSlides(slideshow4.currentSlideIndex, slideshow4);
 
+    var slideshow5 = document.getElementById("slideshow5");
+    slideshow5.currentSlideIndex = 1;
+    showSlides(slideshow5.currentSlideIndex, slideshow5);
+
 }
 
 
